@@ -1,0 +1,4 @@
+build/
+backend/*.o
+data/*.txt
+!data/.gitkeep
